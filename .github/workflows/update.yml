@@ -1,19 +1,23 @@
 name: Update Stricks
 on:
-  schedule:
-    - {cron: '7,22,37,52 14-23 * * *'}     # every 15 minutes, 8 AM to 11 PM Central
-    - {cron: '7,22,37,52 0-4 * * *'}
-    - {cron: '37 5-13 * * *'}              # hourly overnight
+  # Every run starts the next one after a wait timer (job "next"). GitHub's own schedule runs late or skips, so it is only the backup.
+  schedule: [{cron: '7,37 * * * *'}]
   workflow_dispatch:
   push: {branches: [main], paths-ignore: ['ledger/**']}
-permissions: {contents: write, pages: write, id-token: write}
+permissions: {contents: write, pages: write, id-token: write, actions: write}
 concurrency: {group: stricks, cancel-in-progress: false}
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs: {wait: '${{ steps.pace.outputs.wait }}'}
     environment: {name: github-pages, url: '${{ steps.deploy.outputs.page_url || steps.again.outputs.page_url }}'}
     steps:
+      - id: pace                               # 15 minutes from 8 AM to 11 PM Central, hourly overnight
+        run: |
+          h=$((10#$(date -u +%H))); w=wait-15
+          if [ $h -ge 5 ] && [ $h -lt 14 ] && [ "$GITHUB_EVENT_NAME" != push ]; then w=wait-60; fi
+          echo "wait=$w" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with: {python-version: '3.12', cache: pip}
@@ -45,3 +49,11 @@ jobs:
       - id: again
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
+  next:                                        # waits without using a machine, then starts the next update, even if this one failed
+    needs: update
+    if: always()
+    runs-on: ubuntu-latest
+    environment: {name: "${{ needs.update.outputs.wait || 'wait-15' }}", deployment: false}
+    steps:
+      - run: for i in 1 2 3 4; do gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/dispatches" -f ref=main && exit 0; sleep 30; done; exit 1
+        env: {GH_TOKEN: '${{ github.token }}'}
