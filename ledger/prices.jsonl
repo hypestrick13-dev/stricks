@@ -7,3 +7,4 @@
 {"b":"Kalshi","dec":1.4588,"ev":0.054,"h":"adbaeaf87e5f05a5","key":"401893029|5080145|1","label":"Points","line":0.5,"name":"Cutter Gauthier","prob":0.7225,"side":"Over","sport":"nhl","ts":"2026-12-29T19:24:21+00:00"}
 {"b":"Kalshi","dec":1.2475,"ev":0.0743,"h":"bb076faddde0334a","key":"401873159|5220680|13","label":"Rec Yards","line":59.5,"name":"Ted Hurst III","prob":0.8611,"side":"Under","sport":"nfl","ts":"2026-12-29T21:04:01+00:00"}
 {"b":"Kalshi","dec":1.2043,"ev":0.0504,"h":"6d319f9c039f6fb9","key":"401873156|4870847|13","label":"Rec Yards","line":79.5,"name":"Ja'Kobi Lane","prob":0.8722,"side":"Under","sport":"nfl","ts":"2026-12-29T21:04:01+00:00"}
+{"b":"Kalshi","dec":1.5241,"ev":0.0533,"h":"85581ed94f2e7c1d","key":"401873156|3116164|14","label":"Receptions","line":1.5,"name":"Mike Gesicki","prob":0.6911,"side":"Over","sport":"nfl","ts":"2026-12-29T21:37:24+00:00"}
