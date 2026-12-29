@@ -1,0 +1,12 @@
+cache/
+site/
+.venv/
+node_modules/
+web/public/ocr/
+web/public/data/board.json
+web/public/data/performance.json
+web/public/data/results.json
+__pycache__/
+*.db
+keys.json
+web/public/data/alerts.json

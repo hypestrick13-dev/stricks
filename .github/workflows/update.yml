@@ -1,0 +1,40 @@
+name: Update Stricks
+on:
+  schedule:
+    - {cron: '7,22,37,52 14-23 * * *'}     # every 15 minutes, 8 AM to 11 PM Central
+    - {cron: '7,22,37,52 0-4 * * *'}
+    - {cron: '37 5-13 * * *'}              # hourly overnight
+  workflow_dispatch:
+  push: {branches: [main], paths-ignore: ['ledger/**']}
+permissions: {contents: write, pages: write, id-token: write}
+concurrency: {group: stricks, cancel-in-progress: false}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: {name: github-pages, url: '${{ steps.deploy.outputs.page_url }}'}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: '3.12', cache: pip}
+      - run: pip install -r requirements.txt
+      - name: Keep past box scores between runs
+        uses: actions/cache@v6
+        with: {path: cache, key: 'box-${{ github.run_id }}', restore-keys: 'box-'}
+      - name: Keep alerts between runs
+        uses: actions/cache@v6
+        with: {path: web/public/data/alerts.json, key: 'alerts-${{ github.run_id }}', restore-keys: 'alerts-'}
+      - run: python -W ignore -m engine.update
+        env: {ODDS_API_KEY: '${{ secrets.ODDS_API_KEY }}'}
+      - name: Save the record
+        run: |
+          git config user.name "stricks-bot"; git config user.email "stricks-bot@users.noreply.github.com"
+          git add ledger; git diff --cached --quiet || { git commit -qm "Record $(date -u +%FT%RZ)"; git pull -q --rebase; git push -q; }
+      - uses: actions/setup-node@v7
+        with: {node-version: 22, cache: npm, cache-dependency-path: web/package-lock.json}
+      - run: npm ci && npm run build
+        working-directory: web
+      - uses: actions/upload-pages-artifact@v5
+        with: {path: site}
+      - id: deploy
+        uses: actions/deploy-pages@v5
