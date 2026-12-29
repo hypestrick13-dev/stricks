@@ -5,3 +5,5 @@
 {"b":"Kalshi","dec":1.5711,"ev":0.0517,"h":"52f090223922f153","key":"401910214|4278049|6","label":"Blocks","line":1.5,"name":"Daniel Gafford","prob":0.6694,"side":"Under","sport":"nba","ts":"2026-12-29T18:18:07+00:00"}
 {"b":"Kalshi","dec":1.8606,"ev":0.0778,"h":"f3b06e167812de5e","key":"401893026|5080171|1","label":"Points","line":0.5,"name":"Jimmy Snuggerud","prob":0.5793,"side":"Over","sport":"nhl","ts":"2026-12-29T18:51:25+00:00"}
 {"b":"Kalshi","dec":1.4588,"ev":0.054,"h":"adbaeaf87e5f05a5","key":"401893029|5080145|1","label":"Points","line":0.5,"name":"Cutter Gauthier","prob":0.7225,"side":"Over","sport":"nhl","ts":"2026-12-29T19:24:21+00:00"}
+{"b":"Kalshi","dec":1.2475,"ev":0.0743,"h":"bb076faddde0334a","key":"401873159|5220680|13","label":"Rec Yards","line":59.5,"name":"Ted Hurst III","prob":0.8611,"side":"Under","sport":"nfl","ts":"2026-12-29T21:04:01+00:00"}
+{"b":"Kalshi","dec":1.2043,"ev":0.0504,"h":"6d319f9c039f6fb9","key":"401873156|4870847|13","label":"Rec Yards","line":79.5,"name":"Ja'Kobi Lane","prob":0.8722,"side":"Under","sport":"nfl","ts":"2026-12-29T21:04:01+00:00"}
