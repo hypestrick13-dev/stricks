@@ -24,3 +24,4 @@
 {"b":"Kalshi","dec":1.8958,"ev":0.0518,"h":"6c5811a59cab0d61","key":"401910222|3078576|3","label":"Rebounds","line":3.5,"name":"Derrick White","prob":0.5548,"side":"Over","sport":"nba","ts":"2026-12-30T19:22:16+00:00"}
 {"b":"Kalshi","dec":1.8958,"ev":0.0602,"h":"d3c412dc1300e3b7","key":"401910221|4277905|1","label":"Points","line":19.5,"name":"Trae Young","prob":0.5593,"side":"Under","sport":"nba","ts":"2026-12-30T19:38:44+00:00"}
 {"b":"Kalshi","dec":1.8606,"ev":0.05,"h":"2fa3a01d48ae4a00","key":"401910220|4066372|4","label":"3-Pointers","line":1.5,"name":"Kevin Huerter","prob":0.5644,"side":"Under","sport":"nba","ts":"2026-12-30T20:11:42+00:00"}
+{"b":"Kalshi","dec":1.9324,"ev":0.0707,"h":"c378f7135bbf3141","key":"401873170|4685201|10","label":"Pass TDs","line":0.5,"name":"Tanner McKee","prob":0.5541,"side":"Under","sport":"nfl","ts":"2026-12-30T21:01:41+00:00"}
