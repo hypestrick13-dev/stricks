@@ -12,3 +12,4 @@
 {"b":"Kalshi","dec":1.8267,"ev":0.0502,"h":"110265dcf7b46810","key":"401910214|3032977|2","label":"Assists","line":5.5,"name":"Giannis Antetokounmpo","prob":0.5749,"side":"Under","sport":"nba","ts":"2026-12-29T23:49:05+00:00"}
 {"b":"Kalshi","dec":1.7031,"ev":0.0657,"h":"605061633d271a98","key":"401910215|5104157|6","label":"Blocks","line":3.5,"name":"Victor Wembanyama","prob":0.6257,"side":"Under","sport":"nba","ts":"2026-12-30T00:21:57+00:00"}
 {"b":"Kalshi","dec":1.3104,"ev":0.1007,"h":"7ea474fdd6c7e6ee","key":"401873157|4240391|10","label":"Pass TDs","line":1.5,"name":"Tommy DeVito","prob":0.84,"side":"Under","sport":"nfl","ts":"2026-12-30T03:23:01+00:00"}
+{"b":"Kalshi","dec":1.5472,"ev":0.0656,"h":"e33a15963a227e2e","key":"401873156|4362238|14","label":"Receptions","line":2.5,"name":"Chase Brown","prob":0.6887,"side":"Over","sport":"nfl","ts":"2026-12-30T09:59:44+00:00"}
