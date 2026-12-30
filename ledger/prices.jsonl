@@ -22,3 +22,4 @@
 {"b":"Kalshi","dec":1.5241,"ev":0.0528,"h":"9d54dad3b1642d87","key":"401910222|4066354|3","label":"Rebounds","line":3.5,"name":"Payton Pritchard","prob":0.6908,"side":"Under","sport":"nba","ts":"2026-12-30T17:59:42+00:00"}
 {"b":"Polymarket","dec":1.6609,"ev":0.0539,"h":"01df26ceb75e22fb","key":"401910221|4277905|4","label":"3-Pointers","line":2.5,"name":"Trae Young","prob":0.6346,"side":"Under","sport":"nba","ts":"2026-12-30T19:05:44+00:00"}
 {"b":"Kalshi","dec":1.8958,"ev":0.0518,"h":"6c5811a59cab0d61","key":"401910222|3078576|3","label":"Rebounds","line":3.5,"name":"Derrick White","prob":0.5548,"side":"Over","sport":"nba","ts":"2026-12-30T19:22:16+00:00"}
+{"b":"Kalshi","dec":1.8958,"ev":0.0602,"h":"d3c412dc1300e3b7","key":"401910221|4277905|1","label":"Points","line":19.5,"name":"Trae Young","prob":0.5593,"side":"Under","sport":"nba","ts":"2026-12-30T19:38:44+00:00"}
