@@ -2,6 +2,13 @@
 const erf = x => { const t = 1 / (1 + .3275911 * Math.abs(x)), y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - .284496736) * t + .254829592) * t * Math.exp(-x * x); return x >= 0 ? y : -y; };
 export const Phi = z => .5 * (1 + erf(z / Math.SQRT2));
 export const dec = a => { if (a == null || a === '') return null; if (/even/i.test(a)) return 2; const v = parseFloat(a); return !v ? null : v > 0 ? 1 + v / 100 : 1 - 100 / v; };
+// Decimal payout to the -110 / +150 style.
+export const am = d => { if (!(d > 1)) return null; const v = d >= 2 ? (d - 1) * 100 : -100 / (d - 1); return (v < 0 ? '-' : '+') + Math.max(100, Math.round(Math.abs(v))); };
+// Odds for one pick: the DraftKings price, else the best price another site has on the same line, else what our own chance works out to (est).
+export function odds({ price, books, side, line, prob }) {
+  if (dec(price)) return { t: am(dec(price)), src: 'DraftKings' }; const q = (books || []).filter(b => b.dec > 1 && b.side === side && b.line === line).sort((x, y) => y.dec - x.dec)[0];
+  return q ? { t: am(q.dec), src: q.b } : prob > 0 && prob < 1 ? { t: am(1 / prob), src: 'est.', est: true } : null;
+}
 export function chances(mu, disp, yards, line) {
   const whole = Number.isInteger(+line); mu = Math.max(mu, .05);
   if (yards) { const sd = Math.hypot(disp[0] * mu, disp[1]); return whole ? { over: Phi((mu - line - .5) / sd), push: Phi((mu - line + .5) / sd) - Phi((mu - line - .5) / sd) } : { over: Phi((mu - line) / sd), push: 0 }; }
