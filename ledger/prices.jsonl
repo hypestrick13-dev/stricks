@@ -11,3 +11,4 @@
 {"b":"Kalshi","dec":1.6476,"ev":0.0681,"h":"0b90241c3754b36e","key":"401910212|4576060|3","label":"Rebounds","line":3.5,"name":"Ryan Kalkbrenner","prob":0.6483,"side":"Over","sport":"nba","ts":"2026-12-29T23:49:05+00:00"}
 {"b":"Kalshi","dec":1.8267,"ev":0.0502,"h":"110265dcf7b46810","key":"401910214|3032977|2","label":"Assists","line":5.5,"name":"Giannis Antetokounmpo","prob":0.5749,"side":"Under","sport":"nba","ts":"2026-12-29T23:49:05+00:00"}
 {"b":"Kalshi","dec":1.7031,"ev":0.0657,"h":"605061633d271a98","key":"401910215|5104157|6","label":"Blocks","line":3.5,"name":"Victor Wembanyama","prob":0.6257,"side":"Under","sport":"nba","ts":"2026-12-30T00:21:57+00:00"}
+{"b":"Kalshi","dec":1.3104,"ev":0.1007,"h":"7ea474fdd6c7e6ee","key":"401873157|4240391|10","label":"Pass TDs","line":1.5,"name":"Tommy DeVito","prob":0.84,"side":"Under","sport":"nfl","ts":"2026-12-30T03:23:01+00:00"}
