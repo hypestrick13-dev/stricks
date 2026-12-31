@@ -59,3 +59,4 @@
 {"b":"Kalshi","dec":1.8958,"ev":0.0563,"h":"68e954bb6fdea098","key":"401893041|4697382|1","label":"Points","line":0.5,"name":"Alexis Lafreniere","prob":0.5572,"side":"Over","sport":"nhl","ts":"2026-12-31T18:31:50+00:00"}
 {"b":"Polymarket","dec":1.8435,"ev":0.0857,"h":"a5d49bb4d1582fad","key":"401910227|4397475|1","label":"Points","line":10.5,"name":"AJ Green","prob":0.5889,"side":"Under","sport":"nba","ts":"2026-12-31T19:05:07+00:00"}
 {"b":"Kalshi","dec":1.5241,"ev":0.0663,"h":"2caa31675a316e8e","key":"401873159|5220680|14","label":"Receptions","line":3.5,"name":"Ted Hurst III","prob":0.6997,"side":"Under","sport":"nfl","ts":"2026-12-31T19:05:07+00:00"}
+{"b":"Polymarket","dec":1.7782,"ev":0.0625,"h":"7c29298922596324","key":"401910227|4431680|3","label":"Rebounds","line":8.5,"name":"Onyeka Okongwu","prob":0.5975,"side":"Under","sport":"nba","ts":"2026-12-31T19:21:45+00:00"}
