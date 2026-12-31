@@ -67,3 +67,4 @@
 {"b":"Kalshi","dec":1.5472,"ev":0.0656,"h":"21e2cabcc0290834","key":"401910230|3032976|6","label":"Blocks","line":1.5,"name":"Rudy Gobert","prob":0.6887,"side":"Under","sport":"nba","ts":"2026-12-31T20:44:14+00:00"}
 {"b":"Kalshi","dec":1.4588,"ev":0.0505,"h":"fabd2e1f35924773","key":"401873165|4682648|14","label":"Receptions","line":1.5,"name":"Malachi Fields","prob":0.7201,"side":"Over","sport":"nfl","ts":"2026-12-31T21:00:49+00:00"}
 {"b":"Kalshi","dec":1.2626,"ev":0.055,"h":"9fe7dbe81de0dcec","key":"401873169|4426388|13","label":"Rec Yards","line":99.5,"name":"Jameson Williams","prob":0.8356,"side":"Under","sport":"nfl","ts":"2026-12-31T21:34:20+00:00"}
+{"b":"Kalshi","dec":1.5711,"ev":0.0923,"h":"b21a30dcda7f8954","key":"401873161|3915411|14","label":"Receptions","line":1.5,"name":"Ty Johnson","prob":0.6953,"side":"Over","sport":"nfl","ts":"2026-12-31T21:50:55+00:00"}
