@@ -2,6 +2,21 @@ import json, math, pathlib, sys, tempfile, unittest, warnings; warnings.filterwa
 import numpy as np, pandas as pd
 from scipy import stats
 from engine import model as M, features as FT, ledger as L, sources as S, update as U, backtest as B
+class Touchdowns(unittest.TestCase):
+    def test_no_peeking(self):
+        """Changing later games must not change any earlier number, and a game must not see its own touchdowns."""
+        from engine import tds as T; J = json.loads(T.FILE.read_text())["base"]; wk, sn, g, pl = T.tables(); d = T.features(wk, sn, g, pl, J); cut = d.t.quantile(.8); late = set(d[d.t >= cut].game_id); w2 = [w.copy() for w in wk]
+        for w in w2:
+            k = w.game_id.isin(late)
+            for c in ("rushing_tds", "receiving_tds", "carries"): w[c] = w[c].astype(float); w.loc[k, c] = w.loc[k, c].fillna(0) + 3
+        e = T.features(w2, sn, g, pl, J); a, b = d[d.t <= cut][T.F].to_numpy(float), e[e.t <= cut][T.F].to_numpy(float); self.assertTrue(np.allclose(a, b, equal_nan=True)); self.assertFalse(np.allclose(d[d.t > cut][T.F].to_numpy(float), e[e.t > cut][T.F].to_numpy(float), equal_nan=True))
+    def test_list_and_record(self):
+        from engine import tds as T; b = json.load(open(B.OUT/"board.json"))["sports"]["nfl"]; r = b["tds"]; self.assertNotIn("tdError", b); self.assertGreater(len(r), 50); self.assertEqual([x["prob"] for x in r], sorted((x["prob"] for x in r), reverse=True)); self.assertTrue(all(0 < x["prob"] < 1 and x["dec"] > 1 and x["l10"]["h"] <= x["l10"]["n"] for x in r)); self.assertFalse([p for p in b["props"] if p["key"].endswith("td")])
+        old = L.ROOT; L.ROOT = pathlib.Path(tempfile.mkdtemp())
+        try:
+            wk, _, g, pl = T.tables(); h = wk[-1][wk[-1].rushing_tds.fillna(0) > 0].iloc[-1]; m = g[g.game_id == h.game_id].iloc[0]; tb = U.nfl_tables(); pid = next(k for k, v in tb["ids"].items() if v == h.player_id); gid = str(int(m.espn)); at = pd.Timestamp(f"{m.gameday} {m.gametime}", tz="America/New_York"); x = dict(r[0], key=f"{gid}|{pid}|td", start=at.isoformat()); y = dict(x, key=f"{gid}|999|td")
+            T.record([x, y], at - pd.Timedelta(days=1)); self.assertFalse(L.files("tds/")); T.record([x, y], at - pd.Timedelta(hours=1)); T.record([x], at - pd.Timedelta(minutes=30)); T.settle(at + pd.Timedelta(days=3), tb); got = {z["key"]: z["td"] for z in L.read("td_results.jsonl")}; self.assertGreaterEqual(got[x["key"]], 1); self.assertIsNone(got[y["key"]]); self.assertEqual(T.performance()["n"], 1)
+        finally: L.ROOT = old
 class Maths(unittest.TestCase):
     def test_odds(self):
         self.assertAlmostEqual(M.to_dec('-110'), 1.90909, 4); self.assertEqual(M.to_dec('+150'), 2.5); self.assertEqual(M.to_dec('EVEN'), 2); self.assertIsNone(M.to_dec(None)); self.assertAlmostEqual(M.no_vig('-110', '-110'), .5); self.assertIsNone(M.no_vig('+200', '+200'))

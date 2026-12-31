@@ -49,7 +49,7 @@ def parse_odds(e, sp):
                 if o.get('point') is None or o['name'] not in ('Over', 'Under'): continue
                 out.append(((norm(o.get('description') or ''), d, ty), dict(b=nm, side=o['name'], line=float(o['point']), dec=None if nm in APPS else float(o['price']), alt=m['key'].endswith('_alternate'))))
     return out
-def kalshi(sp):
+def kalshi(sp, series=None):
     def one(x):
         ty, s = x; out, cur = [], ''
         for _ in range(6):
@@ -58,7 +58,10 @@ def kalshi(sp):
             out += j['markets']; cur = j.get('cursor')
             if not cur: break
         return parse_kalshi(out, ty)
-    with cf.ThreadPoolExecutor(3) as ex: return [q for r in ex.map(one, KALSHI[sp].items()) for q in r]
+    with cf.ThreadPoolExecutor(3) as ex: return [q for r in ex.map(one, (series or KALSHI[sp]).items()) for q in r]
+def touchdowns():
+    """Kalshi's "1+ touchdowns" market for every listed player: (name, day) -> the price of yes."""
+    return {(w, d): q for (w, d, _), q in kalshi('nfl', {31: 'KXNFLTD'}) if q['side'] == 'Over' and q['line'] == .5}
 def poly(sp, now):
     sid, types = POLY[sp]
     if not types: return []

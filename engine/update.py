@@ -1,6 +1,6 @@
 """One live cycle: fetch, rate, check, record, settle, publish. Safe to run as often as you like."""
 import json, math, pathlib, sys, traceback, numpy as np, pandas as pd
-from . import features as FT, model as M, sources as S, ledger as L, picks as K, matchup as MU, safe as SF, books as B, alerts as AL
+from . import features as FT, model as M, sources as S, ledger as L, picks as K, matchup as MU, safe as SF, books as B, alerts as AL, tds as TD
 from .backtest import OUT, RULE, train_mask
 HOURS = {'nba': 40, 'nhl': 40, 'nfl': 24*8}; PAY = {2: 3, 3: 6}
 def upcoming(sp, games, props, people, tb):
@@ -127,7 +127,11 @@ def sport(sp, now, bt, hist_lines):
             z = done[done.pid == p['pid']].tail(40)
             players[p['pid']] = dict(name=w['name'], pos=w['pos'], photo=w['photo'], injury=w['injury'], injuryDate=w['injuryDate'], team=w['team'], sport=sp, mates=mates.get(p['pid'], []), log=[[t.strftime('%Y-%m-%d'), o, int(h), *[None if v != v else round(float(v), 3) for v in vs]] for t, o, h, *vs in z[['t','opp','home'] + LOG[sp]].itertuples(index=False)], gameIds=list(z.gid))
     side_ab = {t: a for g in up for t, a in ((g['home']['id'], g['home']['ab']), (g['away']['id'], g['away']['ab']))}
-    return dict(games=[g for g in games if g['state'] != 'post' and pd.Timestamp(g['start']) < now + pd.Timedelta(hours=HOURS[sp])], props=rows, players=players, ranks=rk, corr=correlations(d, sp), fetched=got, boxThrough=lastbox.isoformat(), injuries=[dict(pid=k, name=v['name'], pos=v['pos'], team=side_ab.get(v['team']), status=v['injury'], date=v['injuryDate'], sport=sp) for k, v in people.items() if v.get('injury') and v['injury'].lower() != 'active']), done
+    extra = {}
+    if sp == 'nfl':                                             # its own list: if it fails, the props still go out
+        try: extra['tds'] = TD.board(up, people, tb, B.touchdowns(), B.norm, B.day); TD.record(extra['tds'], now); TD.settle(now, tb)
+        except Exception as e: extra.update(tds=extra.get('tds', []), tdError=str(e)[:200]); traceback.print_exc()
+    return dict(**extra, games=[g for g in games if g['state'] != 'post' and pd.Timestamp(g['start']) < now + pd.Timedelta(hours=HOURS[sp])], props=rows, players=players, ranks=rk, corr=correlations(d, sp), fetched=got, boxThrough=lastbox.isoformat(), injuries=[dict(pid=k, name=v['name'], pos=v['pos'], team=side_ab.get(v['team']), status=v['injury'], date=v['injuryDate'], sport=sp) for k, v in people.items() if v.get('injury') and v['injury'].lower() != 'active']), done
 def record(res, now, hist):
     ts = now.isoformat(timespec='seconds'); day = now.tz_convert('America/New_York').strftime('%Y-%m-%d'); new, seen = [], set()
     for sp, r in res.items():
@@ -166,12 +170,12 @@ def performance():
     for lab, f in (('Played 6+ fewer minutes than expected', lambda m: m <= -6), ('Minutes close to expected', lambda m: abs(m) < 6), ('Played 6+ more minutes than expected', lambda m: m >= 6)):
         q = [(x, g) for x, g, m in late if f(m)]
         if q: causes.append(dict(label=lab, n=len(q), hit=round(float(np.mean([g == 'win' for _, g in q])), 4), said=round(float(np.mean([max(x['p'], 1-x['p']) for x, _ in q])), 4)))
-    bad = [m for m in map(L.verify, ['picks.jsonl', 'potd.jsonl', 'slips.jsonl', 'prices.jsonl', *L.files('evaluations/'), *L.files('results/'), *L.files('lines/')]) if m]
+    bad = [m for m in map(L.verify, ['picks.jsonl', 'potd.jsonl', 'slips.jsonl', 'prices.jsonl', *L.files('evaluations/'), *L.files('results/'), *L.files('lines/'), *L.files('tds/'), 'td_results.jsonl']) if m]
     res_ = lambda l: grade(l, R[l['key']]['actual']) if l['key'] in R else 'pending'; potd = [dict(x, result=res_(x), actual=R.get(x['key'], {}).get('actual')) for x in L.read('potd.jsonl')]; slips = []
     for x in L.read('slips.jsonl'):
         for s in x['slips']: g = [res_(l) for l in s['legs']]; slips.append(dict(day=x['day'], prob=s['prob'], legs=[dict(l, result=z) for l, z in zip(s['legs'], g)], result='loss' if 'loss' in g else 'pending' if 'pending' in g else 'win' if set(g) == {'win'} else 'void'))
     prices = [dict(x, result=res_(x)) for x in L.read('prices.jsonl')]
-    return dict(potd=potd, slips=slips, prices=prices, picks=picks, evaluated=len(ev), graded=len(G), brier=dict(blend=B(lambda x: x['p']), market=B(lambda x: x['market'])), calibration=cal, causes=causes, record='intact' if not bad else bad)
+    return dict(tds=TD.performance(), potd=potd, slips=slips, prices=prices, picks=picks, evaluated=len(ev), graded=len(G), brier=dict(blend=B(lambda x: x['p']), market=B(lambda x: x['market'])), calibration=cal, causes=causes, record='intact' if not bad else bad)
 def main():
     now = pd.Timestamp.now('UTC'); bt = json.load(open(OUT/'backtest.json')); res, done, errs, hist = {}, {}, [], {}
     for f in L.files('lines/')[-10:]:

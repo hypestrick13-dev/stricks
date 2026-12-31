@@ -6,6 +6,9 @@ INJ = {'injuries': []}
 def made_up(u):
     """Invented Kalshi prices around each posted line, only so the tests have something to match. Never shipped to the app."""
     from engine import books as B, features as FT, safe as SF
+    if 'series_ticker=KXNFLTD&' in u:
+        J = json.load(open(pathlib.Path(__file__).parent / 'prices/seed.json')); who = sorted({(n, d) for k, v in J.items() if k.startswith('nfl|') for n, d, _ in v})
+        return dict(cursor='', markets=[dict(event_ticker=f"KXNFLTD-{pd.Timestamp(d).strftime('%y%b%d').upper()}AAABBB", floor_strike=x - .5, strike_type='greater', status='active', yes_sub_title=f'{n}: {x}+', yes_bid_dollars=f'{.4 / x - .02:.2f}', yes_ask_dollars=f'{.4 / x + .02:.2f}', yes_bid_size_fp='200', yes_ask_size_fp='200') for n, d in who for x in (1, 2)])
     s = u.split('series_ticker=')[1].split('&')[0]; ty = next(((sp, t) for sp, m in B.KALSHI.items() for t, x in m.items() if x == s), None); b = json.load(open(pathlib.Path(__file__).parent / 'prices/seed.json')); out = []
     for name, day, line in b.get(f'{ty[0]}|{ty[1]}', []):
         d = pd.Timestamp(day).strftime('%y%b%d').upper()
