@@ -52,3 +52,4 @@
 {"b":"Polymarket","dec":1.878,"ev":0.0584,"h":"4cd0bda8558427f2","key":"401910230|4432816|1","label":"Points","line":21.5,"name":"LaMelo Ball","prob":0.5636,"side":"Under","sport":"nba","ts":"2026-12-31T15:29:53+00:00"}
 {"b":"Kalshi","dec":1.6749,"ev":0.0789,"h":"6240593c654bd45a","key":"401873156|4362628|14","label":"Receptions","line":7.5,"name":"Ja'Marr Chase","prob":0.6442,"side":"Under","sport":"nfl","ts":"2026-12-31T15:46:25+00:00"}
 {"b":"Kalshi","dec":1.7941,"ev":0.0819,"h":"8d525d590654fc9f","key":"401873156|4362238|12","label":"Rush Yards","line":39.5,"name":"Chase Brown","prob":0.603,"side":"Over","sport":"nfl","ts":"2026-12-31T17:26:25+00:00"}
+{"b":"Kalshi","dec":1.3992,"ev":0.073,"h":"a0120e32b79d148b","key":"401873170|4361741|10","label":"Pass TDs","line":2.5,"name":"Brock Purdy","prob":0.7668,"side":"Under","sport":"nfl","ts":"2026-12-31T17:42:49+00:00"}
