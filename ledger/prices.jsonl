@@ -63,3 +63,5 @@
 {"b":"Kalshi","dec":1.8267,"ev":0.0676,"h":"82858ad0d4af0b7b","key":"401910229|4432165|2","label":"Assists","line":5.5,"name":"Jalen Suggs","prob":0.5845,"side":"Under","sport":"nba","ts":"2026-12-31T19:38:22+00:00"}
 {"b":"Kalshi","dec":1.8958,"ev":0.0537,"h":"6e45e09f0d5911ed","key":"401910227|2490149|4","label":"3-Pointers","line":1.5,"name":"CJ McCollum","prob":0.5558,"side":"Under","sport":"nba","ts":"2026-12-31T19:54:57+00:00"}
 {"b":"Kalshi","dec":1.8958,"ev":0.0533,"h":"2ce9ccb46cc48981","key":"401910228|4576087|2","label":"Assists","line":1.5,"name":"Peyton Watson","prob":0.5556,"side":"Under","sport":"nba","ts":"2026-12-31T19:54:57+00:00"}
+{"b":"Kalshi","dec":1.8267,"ev":0.0789,"h":"9d9ce41f4017c3e1","key":"401873165|4682648|13","label":"Rec Yards","line":24.5,"name":"Malachi Fields","prob":0.5906,"side":"Over","sport":"nfl","ts":"2026-12-31T20:44:14+00:00"}
+{"b":"Kalshi","dec":1.5472,"ev":0.0656,"h":"21e2cabcc0290834","key":"401910230|3032976|6","label":"Blocks","line":1.5,"name":"Rudy Gobert","prob":0.6887,"side":"Under","sport":"nba","ts":"2026-12-31T20:44:14+00:00"}
