@@ -30,3 +30,8 @@
 {"b":"Kalshi","dec":1.6476,"ev":0.0625,"h":"2b7891a66aa0b2b0","key":"401873160|3916433|14","label":"Receptions","line":3.5,"name":"Jakobi Meyers","prob":0.6449,"side":"Over","sport":"nfl","ts":"2026-12-30T22:24:31+00:00"}
 {"b":"Kalshi","dec":1.7941,"ev":0.0627,"h":"66dc9117a50d16e1","key":"401873156|3043078|12","label":"Rush Yards","line":39.5,"name":"Derrick Henry","prob":0.5923,"side":"Over","sport":"nfl","ts":"2026-12-30T23:47:12+00:00"}
 {"b":"Kalshi","dec":1.8958,"ev":0.0565,"h":"7f59aebb16fac3da","key":"401873170|3040151|13","label":"Rec Yards","line":59.5,"name":"George Kittle","prob":0.5573,"side":"Under","sport":"nfl","ts":"2026-12-31T00:37:06+00:00"}
+{"b":"Kalshi","dec":1.2184,"ev":0.088,"h":"8594e3a50b504bff","key":"401873158|4429025|13","label":"Rec Yards","line":79.5,"name":"Quentin Johnston","prob":0.893,"side":"Under","sport":"nfl","ts":"2026-12-31T01:10:04+00:00"}
+{"b":"Kalshi","dec":1.7627,"ev":0.0787,"h":"b751bbdf0258a768","key":"401910224|3934719|6","label":"Blocks","line":0.5,"name":"OG Anunoby","prob":0.612,"side":"Over","sport":"nba","ts":"2026-12-31T01:10:04+00:00"}
+{"b":"Kalshi","dec":1.3445,"ev":0.0577,"h":"8f183f8754ccc642","key":"401873158|4038941|10","label":"Pass TDs","line":0.5,"name":"Justin Herbert","prob":0.7867,"side":"Over","sport":"nfl","ts":"2026-12-31T01:10:04+00:00"}
+{"b":"Kalshi","dec":1.2327,"ev":0.0576,"h":"5646fc7597198734","key":"401873158|4912218|13","label":"Rec Yards","line":39.5,"name":"Cyrus Allen","prob":0.8579,"side":"Under","sport":"nfl","ts":"2026-12-31T01:10:04+00:00"}
+{"b":"Kalshi","dec":1.6749,"ev":0.0514,"h":"aae8752fd8a0fcdd","key":"401910224|4433627|5","label":"Steals","line":0.5,"name":"Keyonte George","prob":0.6277,"side":"Over","sport":"nba","ts":"2026-12-31T01:10:04+00:00"}
