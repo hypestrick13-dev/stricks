@@ -43,3 +43,5 @@
 {"b":"Kalshi","dec":1.5017,"ev":0.0556,"h":"84aa293d7e981906","key":"401873156|4038441|14","label":"Receptions","line":3.5,"name":"Justice Hill","prob":0.703,"side":"Under","sport":"nfl","ts":"2026-12-31T04:27:43+00:00"}
 {"b":"Kalshi","dec":1.8267,"ev":0.0762,"h":"a6b15def63f864d0","key":"401873168|4432665|13","label":"Rec Yards","line":89.5,"name":"Brock Bowers","prob":0.5891,"side":"Under","sport":"nfl","ts":"2026-12-31T04:44:16+00:00"}
 {"b":"Kalshi","dec":1.3804,"ev":0.0512,"h":"8ebaa6f0f128fa7d","key":"401873165|2577417|10","label":"Pass TDs","line":2.5,"name":"Dak Prescott","prob":0.7615,"side":"Under","sport":"nfl","ts":"2026-12-31T05:00:46+00:00"}
+{"b":"Kalshi","dec":1.8606,"ev":0.0829,"h":"0aa6cd5e691b5bea","key":"401873161|3918298|12","label":"Rush Yards","line":19.5,"name":"Josh Allen","prob":0.582,"side":"Over","sport":"nfl","ts":"2026-12-31T10:58:12+00:00"}
+{"b":"Kalshi","dec":1.8958,"ev":0.0538,"h":"417aee3eee9427e8","key":"401910229|4066320|1","label":"Points","line":19.5,"name":"Desmond Bane","prob":0.5559,"side":"Under","sport":"nba","ts":"2026-12-31T10:58:12+00:00"}
