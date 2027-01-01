@@ -95,3 +95,5 @@
 {"b":"Kalshi","dec":1.8606,"ev":0.0693,"h":"c550a7ddddbf71f2","key":"401873167|4241416|12","label":"Rush Yards","line":69.5,"name":"Chuba Hubbard","prob":0.5747,"side":"Over","sport":"nfl","ts":"2027-01-01T14:26:43+00:00"}
 {"b":"Kalshi","dec":1.8606,"ev":0.0749,"h":"2f37aeb31fc38290","key":"401873163|14880|9","label":"Completions","line":22.5,"name":"Kirk Cousins","prob":0.5777,"side":"Under","sport":"nfl","ts":"2027-01-01T15:16:34+00:00"}
 {"b":"Polymarket","dec":1.878,"ev":0.0663,"h":"75f9d6da03005bd3","key":"401910236|4277847|3","label":"Rebounds","line":7.5,"name":"Wendell Carter Jr.","prob":0.5678,"side":"Under","sport":"nba","ts":"2027-01-01T15:16:34+00:00"}
+{"b":"Kalshi","dec":1.4799,"ev":0.0569,"h":"ae81e378ec6d0069","key":"401873168|4603186|14","label":"Receptions","line":2.5,"name":"Jack Bech","prob":0.7142,"side":"Under","sport":"nfl","ts":"2027-01-01T15:33:05+00:00"}
+{"b":"Kalshi","dec":1.8267,"ev":0.0512,"h":"1091ccd895873a26","key":"401873168|4870808|20","label":"Rush+Rec Yards","line":79.5,"name":"Jeremiyah Love","prob":0.5755,"side":"Under","sport":"nfl","ts":"2027-01-01T15:33:05+00:00"}
