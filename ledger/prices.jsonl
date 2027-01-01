@@ -101,3 +101,4 @@
 {"b":"Kalshi","dec":1.5472,"ev":0.0647,"h":"53e6661d1aae6a17","key":"401873170|3040151|14","label":"Receptions","line":5.5,"name":"George Kittle","prob":0.6881,"side":"Under","sport":"nfl","ts":"2027-01-01T17:12:32+00:00"}
 {"b":"Kalshi","dec":1.1391,"ev":0.0559,"h":"989f74a7d3790f6f","key":"401873158|4241263|13","label":"Rec Yards","line":49.5,"name":"Charlie Kolar","prob":0.927,"side":"Under","sport":"nfl","ts":"2027-01-01T17:12:32+00:00"}
 {"b":"Kalshi","dec":1.1773,"ev":0.0538,"h":"078d29380b304bd1","key":"401873162|4061956|13","label":"Rec Yards","line":39.5,"name":"Ashton Dulin","prob":0.8951,"side":"Under","sport":"nfl","ts":"2027-01-01T17:12:32+00:00"}
+{"b":"Kalshi","dec":1.5472,"ev":0.0953,"h":"f97fd4ce032d297e","key":"401873165|4361579|14","label":"Receptions","line":1.5,"name":"Javonte Williams","prob":0.7079,"side":"Over","sport":"nfl","ts":"2027-01-01T17:28:54+00:00"}
