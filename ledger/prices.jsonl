@@ -112,3 +112,7 @@
 {"b":"Kalshi","dec":1.4799,"ev":0.0609,"h":"d32a3fbde5676229","key":"401873163|4808766|14","label":"Receptions","line":1.5,"name":"Mason Taylor","prob":0.7168,"side":"Over","sport":"nfl","ts":"2027-01-01T18:34:11+00:00"}
 {"b":"Kalshi","dec":1.9324,"ev":0.1349,"h":"5595601708e3a453","key":"401873157|4568490|11","label":"Carries","line":6.5,"name":"RJ Harvey","prob":0.5873,"side":"Over","sport":"nfl","ts":"2027-01-01T19:07:28+00:00"}
 {"b":"Kalshi","dec":1.5241,"ev":0.0578,"h":"e2b343e61cd94072","key":"401873161|4433971|16","label":"Pass Attempts","line":28.5,"name":"Kyle McCord","prob":0.6941,"side":"Over","sport":"nfl","ts":"2027-01-01T19:07:28+00:00"}
+{"b":"Kalshi","dec":1.6213,"ev":0.1243,"h":"ce889dbaec754f47","key":"401873157|4600981|14","label":"Receptions","line":5.5,"name":"Pat Bryant","prob":0.6934,"side":"Under","sport":"nfl","ts":"2027-01-01T19:57:59+00:00"}
+{"b":"Kalshi","dec":1.8267,"ev":0.0613,"h":"f906586f5bbda00d","key":"401873161|4429501|12","label":"Rush Yards","line":14.5,"name":"Ray Davis","prob":0.581,"side":"Under","sport":"nfl","ts":"2027-01-01T19:57:59+00:00"}
+{"b":"Kalshi","dec":1.7324,"ev":0.0589,"h":"ea1c93cfaef74257","key":"401910236|4066320|3","label":"Rebounds","line":3.5,"name":"Desmond Bane","prob":0.6113,"side":"Under","sport":"nba","ts":"2027-01-01T19:57:59+00:00"}
+{"b":"Kalshi","dec":1.1515,"ev":0.0573,"h":"cae631197a0af84e","key":"401873159|4360797|13","label":"Rec Yards","line":39.5,"name":"Tutu Atwell","prob":0.9182,"side":"Under","sport":"nfl","ts":"2027-01-01T19:57:59+00:00"}
