@@ -88,3 +88,7 @@
 {"b":"Kalshi","dec":1.4588,"ev":0.0505,"h":"463ec6df37979711","key":"401873167|2977187|14","label":"Receptions","line":2.5,"name":"Cooper Kupp","prob":0.7201,"side":"Under","sport":"nfl","ts":"2027-01-01T09:13:25+00:00"}
 {"b":"Kalshi","dec":1.5958,"ev":0.0605,"h":"5342892f5eb97489","key":"401910238|4431678|5","label":"Steals","line":1.5,"name":"Tyrese Maxey","prob":0.6646,"side":"Under","sport":"nba","ts":"2027-01-01T12:11:00+00:00"}
 {"b":"Kalshi","dec":1.2043,"ev":0.0592,"h":"a7861dc3521bbd8c","key":"401873165|4360516|12","label":"Rush Yards","line":69.5,"name":"Tyrone Tracy Jr.","prob":0.8795,"side":"Under","sport":"nfl","ts":"2027-01-01T13:10:39+00:00"}
+{"b":"Kalshi","dec":1.6749,"ev":0.1253,"h":"e4607d1acb9908f3","key":"401873168|4432665|14","label":"Receptions","line":7.5,"name":"Brock Bowers","prob":0.6718,"side":"Under","sport":"nfl","ts":"2027-01-01T14:10:06+00:00"}
+{"b":"Kalshi","dec":1.5958,"ev":0.0786,"h":"0b152a5217316496","key":"401873157|2991662|14","label":"Receptions","line":3.5,"name":"Mack Hollins","prob":0.6759,"side":"Under","sport":"nfl","ts":"2027-01-01T14:10:06+00:00"}
+{"b":"Kalshi","dec":1.6476,"ev":0.0678,"h":"7380f7c0dc31e454","key":"401873169|4685278|14","label":"Receptions","line":3.5,"name":"Luther Burden III","prob":0.6481,"side":"Over","sport":"nfl","ts":"2027-01-01T14:10:06+00:00"}
+{"b":"Kalshi","dec":1.1515,"ev":0.0507,"h":"37189a074ad703dd","key":"401873160|4430539|13","label":"Rec Yards","line":69.5,"name":"Brenton Strange","prob":0.9125,"side":"Under","sport":"nfl","ts":"2027-01-01T14:10:06+00:00"}
