@@ -120,3 +120,5 @@
 {"b":"Kalshi","dec":1.1642,"ev":0.0517,"h":"eb1ff991601045ba","key":"401873159|4568024|14","label":"Receptions","line":3.5,"name":"Josh Williams","prob":0.9033,"side":"Under","sport":"nfl","ts":"2027-01-01T20:31:01+00:00"}
 {"b":"Kalshi","dec":1.1391,"ev":0.059,"h":"f05810f5d861a614","key":"401873160|4432620|13","label":"Rec Yards","line":129.5,"name":"Parker Washington","prob":0.9297,"side":"Under","sport":"nfl","ts":"2027-01-01T20:47:26+00:00"}
 {"b":"Kalshi","dec":1.6476,"ev":0.1051,"h":"ddb2fac1509653e0","key":"401873170|4870795|14","label":"Receptions","line":4.5,"name":"Makai Lemon","prob":0.6707,"side":"Under","sport":"nfl","ts":"2027-01-01T21:04:17+00:00"}
+{"b":"Kalshi","dec":1.6476,"ev":0.0559,"h":"9a170a449c36d755","key":"401873169|4259545|12","label":"Rush Yards","line":79.5,"name":"D'Andre Swift","prob":0.6409,"side":"Under","sport":"nfl","ts":"2027-01-01T21:37:18+00:00"}
+{"b":"Kalshi","dec":1.2184,"ev":0.0521,"h":"114918014b6941e7","key":"401873169|4431299|13","label":"Rec Yards","line":89.5,"name":"Rome Odunze","prob":0.8635,"side":"Under","sport":"nfl","ts":"2027-01-01T21:37:18+00:00"}
