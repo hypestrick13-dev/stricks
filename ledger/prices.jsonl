@@ -86,3 +86,4 @@
 {"b":"Kalshi","dec":1.6213,"ev":0.0607,"h":"cc0c4e2f3afe4566","key":"401873171|4701936|13","label":"Rec Yards","line":69.5,"name":"Matthew Golden","prob":0.6543,"side":"Under","sport":"nfl","ts":"2027-01-01T09:13:25+00:00"}
 {"b":"Kalshi","dec":1.1907,"ev":0.0557,"h":"4c86cc00fdc4571d","key":"401873158|4688813|13","label":"Rec Yards","line":69.5,"name":"Josh Downs","prob":0.8866,"side":"Under","sport":"nfl","ts":"2027-01-01T09:13:25+00:00"}
 {"b":"Kalshi","dec":1.4588,"ev":0.0505,"h":"463ec6df37979711","key":"401873167|2977187|14","label":"Receptions","line":2.5,"name":"Cooper Kupp","prob":0.7201,"side":"Under","sport":"nfl","ts":"2027-01-01T09:13:25+00:00"}
+{"b":"Kalshi","dec":1.5958,"ev":0.0605,"h":"5342892f5eb97489","key":"401910238|4431678|5","label":"Steals","line":1.5,"name":"Tyrese Maxey","prob":0.6646,"side":"Under","sport":"nba","ts":"2027-01-01T12:11:00+00:00"}
