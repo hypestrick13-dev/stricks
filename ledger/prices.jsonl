@@ -81,3 +81,5 @@
 {"b":"Kalshi","dec":1.8958,"ev":0.0612,"h":"338a3e0322f3fe05","key":"401873171|4432708|13","label":"Rec Yards","line":39.5,"name":"Marvin Harrison Jr.","prob":0.5598,"side":"Under","sport":"nfl","ts":"2027-01-01T04:59:00+00:00"}
 {"b":"Kalshi","dec":1.5711,"ev":0.0974,"h":"4522f93db77bffdc","key":"401873164|3929645|14","label":"Receptions","line":3.5,"name":"Juwan Johnson","prob":0.6985,"side":"Under","sport":"nfl","ts":"2027-01-01T06:14:58+00:00"}
 {"b":"Kalshi","dec":1.8267,"ev":0.0693,"h":"e95bbb20f93273d1","key":"401873162|4685702|11","label":"Carries","line":12.5,"name":"Quinshon Judkins","prob":0.5854,"side":"Under","sport":"nfl","ts":"2027-01-01T06:14:58+00:00"}
+{"b":"Kalshi","dec":1.5711,"ev":0.0657,"h":"2d5c912b5a23ac50","key":"401873168|4870808|14","label":"Receptions","line":1.5,"name":"Jeremiyah Love","prob":0.6783,"side":"Over","sport":"nfl","ts":"2027-01-01T07:14:23+00:00"}
+{"b":"Kalshi","dec":1.5711,"ev":0.0544,"h":"a40ed0d801a77f27","key":"401873166|4047650|14","label":"Receptions","line":4.5,"name":"DK Metcalf","prob":0.6711,"side":"Under","sport":"nfl","ts":"2027-01-01T07:14:23+00:00"}
