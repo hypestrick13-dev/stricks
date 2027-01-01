@@ -117,3 +117,4 @@
 {"b":"Kalshi","dec":1.7324,"ev":0.0589,"h":"ea1c93cfaef74257","key":"401910236|4066320|3","label":"Rebounds","line":3.5,"name":"Desmond Bane","prob":0.6113,"side":"Under","sport":"nba","ts":"2027-01-01T19:57:59+00:00"}
 {"b":"Kalshi","dec":1.1515,"ev":0.0573,"h":"cae631197a0af84e","key":"401873159|4360797|13","label":"Rec Yards","line":39.5,"name":"Tutu Atwell","prob":0.9182,"side":"Under","sport":"nfl","ts":"2027-01-01T19:57:59+00:00"}
 {"b":"Kalshi","dec":1.1907,"ev":0.0639,"h":"5c3e2b16c52efd3b","key":"401873166|3925357|13","label":"Rec Yards","line":69.5,"name":"Calvin Ridley","prob":0.8935,"side":"Under","sport":"nfl","ts":"2027-01-01T20:14:30+00:00"}
+{"b":"Kalshi","dec":1.1642,"ev":0.0517,"h":"eb1ff991601045ba","key":"401873159|4568024|14","label":"Receptions","line":3.5,"name":"Josh Williams","prob":0.9033,"side":"Under","sport":"nfl","ts":"2027-01-01T20:31:01+00:00"}
