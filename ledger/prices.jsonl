@@ -70,3 +70,4 @@
 {"b":"Kalshi","dec":1.5711,"ev":0.0923,"h":"b21a30dcda7f8954","key":"401873161|3915411|14","label":"Receptions","line":1.5,"name":"Ty Johnson","prob":0.6953,"side":"Over","sport":"nfl","ts":"2026-12-31T21:50:55+00:00"}
 {"b":"Kalshi","dec":1.2626,"ev":0.0833,"h":"47621aadf2beff63","key":"401873170|4685201|15","label":"Interceptions","line":1.5,"name":"Tanner McKee","prob":0.858,"side":"Under","sport":"nfl","ts":"2026-12-31T22:23:19+00:00"}
 {"b":"Kalshi","dec":1.3272,"ev":0.0517,"h":"af97bb1f6c43a816","key":"401873169|4431611|10","label":"Pass TDs","line":2.5,"name":"Caleb Williams","prob":0.7924,"side":"Under","sport":"nfl","ts":"2026-12-31T22:23:19+00:00"}
+{"b":"Kalshi","dec":1.8267,"ev":0.0605,"h":"59d3e6327633f88a","key":"401893040|5361711|1","label":"Points","line":0.5,"name":"Viggo Bjorck","prob":0.5805,"side":"Under","sport":"nhl","ts":"2027-01-01T00:02:04+00:00"}
