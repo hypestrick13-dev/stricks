@@ -75,3 +75,4 @@
 {"b":"Polymarket","dec":1.6887,"ev":0.0662,"h":"9f614e37223d3eb9","key":"401910233|4066261|4","label":"3-Pointers","line":1.5,"name":"Bam Adebayo","prob":0.6314,"side":"Under","sport":"nba","ts":"2027-01-01T00:51:15+00:00"}
 {"b":"Kalshi","dec":1.4588,"ev":0.0545,"h":"807f68fe8451e8cb","key":"401910232|4592691|5","label":"Steals","line":1.5,"name":"Jake LaRavia","prob":0.7228,"side":"Under","sport":"nba","ts":"2027-01-01T00:51:15+00:00"}
 {"b":"Kalshi","dec":1.7627,"ev":0.0939,"h":"481c170bf4c22632","key":"401910234|4278585|3","label":"Rebounds","line":3.5,"name":"Collin Gillespie","prob":0.6206,"side":"Under","sport":"nba","ts":"2027-01-01T01:07:55+00:00"}
+{"b":"Kalshi","dec":1.5958,"ev":0.0664,"h":"450b422968a92a56","key":"401873162|4431459|14","label":"Receptions","line":5.5,"name":"Tyler Warren","prob":0.6682,"side":"Under","sport":"nfl","ts":"2027-01-01T01:41:05+00:00"}
