@@ -126,3 +126,4 @@
 {"b":"Kalshi","dec":1.2327,"ev":0.0504,"h":"fffd09b37f14866a","key":"401873163|14880|15","label":"Interceptions","line":1.5,"name":"Kirk Cousins","prob":0.8521,"side":"Under","sport":"nfl","ts":"2027-01-01T21:53:49+00:00"}
 {"b":"Kalshi","dec":1.5958,"ev":0.1231,"h":"b96339ed84013511","key":"401873167|4372780|14","label":"Receptions","line":4.5,"name":"Tommy Tremble","prob":0.7038,"side":"Under","sport":"nfl","ts":"2027-01-01T22:42:41+00:00"}
 {"b":"Kalshi","dec":1.9705,"ev":0.1114,"h":"36cedbe797abdc5e","key":"401910237|5093267|3","label":"Rebounds","line":7.5,"name":"Collin Murray-Boyles","prob":0.564,"side":"Under","sport":"nba","ts":"2027-01-01T22:59:01+00:00"}
+{"b":"Kalshi","dec":1.1773,"ev":0.0563,"h":"c6b24c4e2912a330","key":"401873168|4869132|13","label":"Rec Yards","line":69.5,"name":"Reggie Virgil","prob":0.8972,"side":"Under","sport":"nfl","ts":"2027-01-01T23:15:17+00:00"}
