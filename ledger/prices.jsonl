@@ -106,3 +106,6 @@
 {"b":"Kalshi","dec":1.8267,"ev":0.0622,"h":"0aca0e452ca92721","key":"401873165|4696981|11","label":"Carries","line":12.5,"name":"Cam Skattebo","prob":0.5815,"side":"Under","sport":"nfl","ts":"2027-01-01T17:45:22+00:00"}
 {"b":"Kalshi","dec":1.1907,"ev":0.0529,"h":"db2c15334fbf2524","key":"401873160|4879194|13","label":"Rec Yards","line":49.5,"name":"Josh Cameron","prob":0.8843,"side":"Under","sport":"nfl","ts":"2027-01-01T17:45:22+00:00"}
 {"b":"Kalshi","dec":1.1391,"ev":0.0578,"h":"09016bbcce6a52f6","key":"401873162|3051889|13","label":"Rec Yards","line":49.5,"name":"Laquon Treadwell","prob":0.9287,"side":"Under","sport":"nfl","ts":"2027-01-01T18:01:33+00:00"}
+{"b":"Kalshi","dec":1.9705,"ev":0.09,"h":"e79668ed7641e201","key":"401873165|4426354|14","label":"Receptions","line":6.5,"name":"George Pickens","prob":0.5532,"side":"Under","sport":"nfl","ts":"2027-01-01T18:17:46+00:00"}
+{"b":"Kalshi","dec":1.6213,"ev":0.0666,"h":"e4a2523da2580da1","key":"401873164|4880281|14","label":"Receptions","line":3.5,"name":"Jordyn Tyson","prob":0.6579,"side":"Over","sport":"nfl","ts":"2027-01-01T18:17:46+00:00"}
+{"b":"Kalshi","dec":1.1391,"ev":0.0521,"h":"ffd7efd18f69e53a","key":"401873165|3676833|13","label":"Rec Yards","line":49.5,"name":"KaVontae Turpin","prob":0.9237,"side":"Under","sport":"nfl","ts":"2027-01-01T18:17:46+00:00"}
