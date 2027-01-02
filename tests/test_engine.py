@@ -95,6 +95,16 @@ class Daily(unittest.TestCase):
             if p.get('strong'): self.assertFalse(p['vs']['n'] >= 3 and p['vs']['rate'] <= .4)
             if p.get('def'): self.assertTrue(1 <= p['def']['rank'] <= p['def']['of'] <= 32); D[(p['sport'], p['def']['who'])] = p['def']['of']
         self.assertGreater(W, 200); self.assertEqual(D[('nba', 'guards')], 30)
+    def test_teammate_splits(self):
+        seen = 0
+        for sp, r in self.b['sports'].items():
+            for w in r['players'].values():
+                start = {'nba': '2026-10-01', 'nfl': '2026-08-15', 'nhl': '2026-09-15'}[sp]; c = {'nba': 'pts', 'nhl': 'sog', 'nfl': 'cy'}[sp]; i = 3 + self.b['logCols'][sp].index(c); log = [g[i] for g in w['log'] if g[0] >= start]
+                for m in w['mates']:
+                    self.assertIn(m['tonight'], ('out', 'maybe', None)); self.assertNotEqual(m['name'], w['name'])
+                    if m['tonight'] is None or 'avg' not in m or len(log) != m['withN'] + m['withoutN'] or len(log) >= 40: continue
+                    seen += 1; self.assertAlmostEqual(m['avg']['w'][c] * m['withN'] + m['avg']['wo'][c] * m['withoutN'], sum(log), 1)
+        self.assertGreater(seen, 50)
     def test_hit_rates_match_the_game_log(self):
         n = 0
         for p in self.P.values():

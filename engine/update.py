@@ -24,13 +24,19 @@ def clean(o):
     if isinstance(o, np.integer): return int(o)
     return o
 LOG = {'nhl': ['sog','pts','ast','g','toi'], 'nba': ['pts','reb','ast','tpm','stl','blk','min','fga','use','st'], 'nfl': ['py','cmp','att','ptd','int','ry','car','cy','rec','tgt','ay','snap','ts']}
-def teammates(d, pid, team, roster):
-    """Averages with and without each key teammate this season (NBA). Needs 3+ games on both sides."""
-    s = d[(d.team == team) & (d.t >= FT.SEASON['nba']) & ~d.live]; mine = s[s.pid == pid]; out = []
-    top = s[s.pid.isin(roster) & (s.pid != pid)].groupby(['pid','name']).agg(u=('use','mean'), n=('gid','count')).query('n>=5').sort_values('u', ascending=False).head(3).reset_index()
-    for r in top.itertuples():
-        w = mine.gid.isin(s[s.pid == r.pid].gid); a, b = mine[w], mine[~w]
-        out.append(dict(pid=r.pid, name=r.name, status=roster[r.pid].get('injury'), playedLast=bool(len(mine) and mine.gid.iloc[-1] in set(s[s.pid == r.pid].gid)), withN=len(a), withoutN=len(b), **{k: dict(w={c: a[c].mean() for c in ('pts','reb','ast','tpm','min')}, wo={c: b[c].mean() for c in ('pts','reb','ast','tpm','min')}) for k in ('avg',) if len(a) >= 3 and len(b) >= 3}))
+SPLIT = {'nba': ['pts','reb','ast','tpm','stl','blk','min'], 'nhl': ['sog','pts','ast','g','toi'], 'nfl': ['py','cmp','att','ptd','int','ry','car','cy','rec','snap']}
+PLAYS = {'nba': ('min', 18), 'nhl': ('toi', 13), 'nfl': ('snap', .35)}                     # playing time that makes a missing teammate matter
+NO, MAYBE = ('out','doubtful','injured reserve','suspension','physically unable to perform'), ('questionable','day-to-day','game time decision')
+def teammates(d, sp, pid, team, roster):
+    """This season's averages with and without teammates: every regular who is out or might be tonight, and in the NBA his three busiest teammates ("key"). Any split shows how many games it rests on."""
+    s = d[(d.team == team) & (d.t >= FT.SEASON[sp]) & ~d.live]; mine = s[s.pid == pid]; c, least = PLAYS[sp]; out = []
+    load = s['use'] if sp == 'nba' else s.toi if sp == 'nhl' else s.att + s.car + s.tgt
+    g = s.assign(load_=load)[s.pid.isin(roster) & (s.pid != pid)].groupby('pid').agg(name=('name','last'), u=('load_','mean'), m=(c,'mean'), n=('gid','count')).sort_values('u', ascending=False)
+    top = list(g[g.n >= 5].index[:3]) if sp == 'nba' else []; st = {k: (roster[k].get('injury') or 'Active').lower() for k in g.index}
+    gone = [k for k in g.index if st[k] in NO + MAYBE and g.n[k] >= 3 and g.m[k] >= least]; gone = sorted(gone, key=lambda k: st[k] in MAYBE)[:4]
+    for k in top + [k for k in gone if k not in top]:
+        his = set(s[s.pid == k].gid); w = mine.gid.isin(his); a, b = mine[w], mine[~w]; need = 1 if k in gone else 3; z = lambda q: {x: q[x].mean() for x in SPLIT[sp]}
+        out.append(dict(pid=k, name=roster[k]['name'], status=roster[k].get('injury'), key=k in top, tonight='out' if k in gone and st[k] in NO else 'maybe' if k in gone else None, playedLast=bool(len(mine) and mine.gid.iloc[-1] in his), withN=len(a), withoutN=len(b), **({'avg': dict(w=z(a), wo=z(b))} if min(len(a), len(b)) >= need else {})))
     return out
 def ranks(d, sp):
     s = d[(d.t >= FT.SEASON[sp]) & ~d.live]; base = ['pts','reb','ast','tpm','stl','blk'] if sp == 'nba' else ['sog','pts','ast'] if sp == 'nhl' else ['py','cmp','att','ptd','int','ry','car','cy','rec']; g = s.groupby(['gid','opp'])[base].sum().groupby('opp').mean(); r = g.rank(); return {o: {b: dict(avg=g.loc[o, b], rank=int(r.loc[o, b]), of=len(g)) for b in base} for o in g.index}
@@ -114,9 +120,9 @@ def sport(sp, now, bt, hist_lines):
         if w.get('injury') and w['injury'].lower() != 'active': why.append(f"Listed as {w['injury']}")
         if p['ty'] not in good and sp != 'nfl': why.append(f"Model hasn't beaten the market on {lab} in testing")
         if stale: why.append(f'Box scores are only current to {lastbox:%b %d}')
+        if x is not None and p['pid'] not in mates: mates[p['pid']] = teammates(d, sp, p['pid'], x.team, {k: v for k, v in people.items() if v['team'] == w['team']})
         if sp == 'nba' and x is not None:
-            if p['pid'] not in mates: mates[p['pid']] = teammates(d, p['pid'], x.team, {k: v for k, v in people.items() if v['team'] == w['team']})
-            for q in mates[p['pid']]:
+            for q in (q for q in mates[p['pid']] if q['key']):
                 s = (q['status'] or 'Active').lower()
                 if s in ('out','doubtful') and q['playedLast']: why.append(f"{q['name']} is newly {s}, which the model doesn't include")
                 elif s not in ('active','out','doubtful'): why.append(f"Depends on {q['name']} ({q['status']})")
