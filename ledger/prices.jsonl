@@ -136,3 +136,4 @@
 {"b":"Kalshi","dec":1.5241,"ev":0.0562,"h":"35c886b1bcd01404","key":"401873170|15818|14","label":"Receptions","line":5.5,"name":"Keenan Allen","prob":0.693,"side":"Under","sport":"nfl","ts":"2027-01-02T01:42:44+00:00"}
 {"b":"Kalshi","dec":1.5017,"ev":0.0504,"h":"c244592669c756c0","key":"401873169|4723086|14","label":"Receptions","line":5.5,"name":"Colston Loveland","prob":0.6995,"side":"Under","sport":"nfl","ts":"2027-01-02T05:00:48+00:00"}
 {"b":"Kalshi","dec":1.8606,"ev":0.0544,"h":"afea2e7c5ce880e4","key":"401873160|3068267|11","label":"Carries","line":4.5,"name":"Austin Ekeler","prob":0.5667,"side":"Over","sport":"nfl","ts":"2027-01-02T05:48:37+00:00"}
+{"b":"Kalshi","dec":1.6213,"ev":0.0655,"h":"3ece46de72219757","key":"401873162|5081397|14","label":"Receptions","line":2.5,"name":"Dylan Sampson","prob":0.6572,"side":"Over","sport":"nfl","ts":"2027-01-02T11:46:31+00:00"}
