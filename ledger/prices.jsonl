@@ -129,3 +129,5 @@
 {"b":"Kalshi","dec":1.1773,"ev":0.0563,"h":"c6b24c4e2912a330","key":"401873168|4869132|13","label":"Rec Yards","line":69.5,"name":"Reggie Virgil","prob":0.8972,"side":"Under","sport":"nfl","ts":"2027-01-01T23:15:17+00:00"}
 {"b":"Kalshi","dec":1.8958,"ev":0.0836,"h":"9bacfe50031261b0","key":"401910237|5149115|3","label":"Rebounds","line":5.5,"name":"Allen Graves","prob":0.5716,"side":"Under","sport":"nba","ts":"2027-01-02T00:04:18+00:00"}
 {"b":"Kalshi","dec":1.8606,"ev":0.095,"h":"cbf8a636fda8b928","key":"401910238|4431678|2","label":"Assists","line":5.5,"name":"Tyrese Maxey","prob":0.5885,"side":"Under","sport":"nba","ts":"2027-01-02T00:53:51+00:00"}
+{"b":"Kalshi","dec":1.1773,"ev":0.0544,"h":"368736a4c24e16b9","key":"401873160|4241985|12","label":"Rush Yards","line":69.5,"name":"J.K. Dobbins","prob":0.8956,"side":"Under","sport":"nfl","ts":"2027-01-02T01:26:18+00:00"}
+{"b":"Kalshi","dec":1.6749,"ev":0.0517,"h":"000dd359a8d85dd6","key":"401873164|4569559|13","label":"Rec Yards","line":19.5,"name":"Devaughn Vele","prob":0.6279,"side":"Over","sport":"nfl","ts":"2027-01-02T01:26:18+00:00"}
